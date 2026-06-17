@@ -3,6 +3,7 @@ all these are anime screenshots. i just removed the background and did some edit
 sticker_01.webp: add sweat droplet<br/>
 sticker_05.webp: filp the img vertically (i still mix up horizontal with vertical after all these years…)<br/>
 sticker_16.webp: edit heavily to make Yu salute (orig img has Yu smiling w/ his eyes close and his hand behind his head)<br/>
+sticker_26.webp: remove sweat droplet<br/>
 sticker_41.webp: make it match w/ sticker_40 (orig img is from day time)<br/>
 sticker_45.webp: make Yu's mouth smaller<br/>
 sticker_46.webp: make it match w/ other normal stickers (orig img is from night time)<br/>
